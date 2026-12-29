@@ -6,7 +6,7 @@
 
 ## Listen: 11 Mandarin clips and 5 paired comparisons
 
-[35 s · WAV](demos/highlights.wav) · [Audio / 逐条试听](demos/README.md) · [Offline player / 下载后打开](demos/index.html)
+**[Listen online](https://estrellajer.github.io/Qwen-SVG-Reproduction/demos/)** · [35 s · WAV](demos/highlights.wav) · [Audio / 逐条试听](demos/README.md) · [Offline player / 下载后打开](demos/index.html)
 
 Start with **01**: the last word disappears in both baseline ASR transcripts. Compare the audio yourself. These are selected historical **HNMDEC** generations, not outputs from the six Hub adapters. The joint results below are a different experiment.
 
@@ -57,3 +57,7 @@ On the same 16 held-out acting scenes, we compared a cold-start student with a s
 Playback alone misses the main failure: a scene can move and make sound without saying the requested line. These small diagnostic runs do not establish a gain from distillation. See the [model card](https://huggingface.co/EstarHash/code2media-qwen3.5-9b-loras) for separate speech results and checkpoint roles.
 
 Model inference here covers vision only. The standalone speech codec is included, but speech and joint model runners, full training code, datasets and evaluation harnesses are not. MANIFEST.tsv lists sizes and SHA-256 digests for the six adapter/config pairs on the Hub.
+
+## License
+
+Original source code is licensed under [Apache-2.0](LICENSE). This grant excludes model weights, audio (including samples embedded in the player), and third-party materials. See [scope](LICENSE-SCOPE.md).

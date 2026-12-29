@@ -6,7 +6,7 @@
 
 ## 先听语音：11 条精选、5 组同句对照
 
-[35 s · WAV](demos/highlights.wav) · [Audio / 逐条试听](demos/README.md) · [Offline player / 下载后打开](demos/index.html)
+**[在线试听](https://estrellajer.github.io/Qwen-SVG-Reproduction/demos/)** · [35 s · WAV](demos/highlights.wav) · [Audio / 逐条试听](demos/README.md) · [Offline player / 下载后打开](demos/index.html)
 
 建议先听第 01 条「院子里的桃花开得很美」，再听第 03 条「明天早上记得带伞」。这是早期 **HNMDEC** 模型的生成结果，不是六个 HF 适配器的输出，也不是下文联合实验的成绩。
 
@@ -35,3 +35,7 @@
 - **联合生成**：先做单项，再做合写；按相同题目追踪能力丢失。视觉教师用 Anchor SFT，语音教师用 p03，而非 GRPO 和 p04。[完整路线与检查点映射](METHODS.md)
 
 当前未包含训练集、完整训练器、语音与联合模型推理入口或逐题回放。完整率与音质请分开判断；尚无真人盲听结论。
+
+## 许可范围
+
+本项目自有源代码采用 [Apache-2.0](LICENSE)。权重、音频（含播放器内嵌样例）和第三方材料不在本次代码授权范围内。[详细说明](LICENSE-SCOPE.md)

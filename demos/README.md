@@ -1,6 +1,6 @@
 # Qwen-SVG Reproduction — Code2Media · Mandarin speech demos / 普通话试听
 
-[Continuous reel · 连续试听](highlights.wav) · [Download the offline player](index.html) · [Transcripts & hashes](cases.csv)
+**[Listen online · 在线试听](https://estrellajer.github.io/Qwen-SVG-Reproduction/demos/)** · [Continuous reel · 连续试听](highlights.wav) · [Download the offline player](index.html) · [Transcripts & hashes](cases.csv)
 
 **Start with 01, 03 and 11.** Compare the last word, a near miss and a longer sentence. Download the HTML and open it locally; GitHub displays HTML as source. No server or dependencies required.
 

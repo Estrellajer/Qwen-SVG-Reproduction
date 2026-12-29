@@ -1,0 +1,11 @@
+split,checkpoint,n,voice_playable,dual_asr_exact,mean_cer_pct,svg_motion,both_playable,full_pass
+mandarin,p03,64,64,51,2.57,,,
+mandarin,p04,64,63,49,4.50,,,
+legacy_emotion,p03,16,10,0,87.40,,,
+legacy_emotion,p04,16,13,0,87.45,,,
+heldout_read,p03,16,10,2,58.31,,,
+heldout_act,p03,16,8,0,81.08,,,
+heldout_read,p04,16,12,1,68.51,,,
+heldout_act,p04,16,11,0,89.67,,,
+joint_heldout,cold_start,16,,,,13,3,0
+joint_heldout,opd_24,16,,,,10,4,0

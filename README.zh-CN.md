@@ -1,6 +1,8 @@
-# Code2Media｜在 Qwen3.5-9B 上部分复现 Qwen-SVG 的代码生成思路
+# Qwen-SVG 复现 — Code2Media
 
-[English](README.md) · [六个 LoRA](https://huggingface.co/EstarHash/code2media-qwen3.5-9b-loras) · [踩坑复盘](LESSONS.zh-CN.md) · [实验数据](results.csv)
+**基于 Qwen3.5-9B 的非官方部分复现。** 我们让模型用代码画 SVG 动画、合成普通话，再尝试把两项能力放进同一个模型。
+
+[English](README.md) · [六个 LoRA](https://huggingface.co/EstarHash/code2media-qwen3.5-9b-loras) · [训练路线与权重对应表](METHODS.md) · [踩坑复盘](LESSONS.zh-CN.md) · [实验数据](results.csv)
 
 ## 先听语音：11 条精选、5 组同句对照
 
@@ -15,6 +17,9 @@
 ## 不用 GPU 可以验证什么？
 
 安装 Python 和 Node.js 后，在虚拟环境中执行：
+
+    git clone https://github.com/Estrellajer/Qwen-SVG-Reproduction.git
+    cd Qwen-SVG-Reproduction
 
     python -m pip install numpy
     python -m unittest -v

@@ -1,4 +1,4 @@
-# Code2Audio · Mandarin speech samples / 普通话试听
+# Qwen-SVG Reproduction — Code2Media · Mandarin speech demos / 普通话试听
 
 [Continuous reel · 连续试听](highlights.wav) · [Download the offline player](index.html) · [Transcripts & hashes](cases.csv)
 

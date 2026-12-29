@@ -1,4 +1,4 @@
-# From SVG to speech: what Code2Media actually tested
+# Qwen-SVG reproduction methods: SVG training, speech synthesis and joint generation
 
 [Overview](README.md) · [Failure analysis](LESSONS.md) · [Hub](https://huggingface.co/EstarHash/code2media-qwen3.5-9b-loras)
 

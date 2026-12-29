@@ -1,6 +1,8 @@
-# Code2Media — a partial reproduction of Qwen-SVG's code-first approach
+# Qwen-SVG Reproduction — Code2Media
 
-[中文首页](README.zh-CN.md) · [Methods & checkpoints](METHODS.md) · [English field notes](LESSONS.md) · [中文复盘：让 9B 写有声 SVG，踩了哪些坑？](LESSONS.zh-CN.md) · [Results CSV](results.csv)
+**An unofficial, partial reproduction of [Qwen-SVG](https://github.com/QwenLM/Qwen-SVG) with Qwen3.5-9B.** Explore SVG animation, hear Mandarin speech generated from code, and see what happened when we trained one model to do both.
+
+[中文首页](README.zh-CN.md) · [Download 6 LoRAs](https://huggingface.co/EstarHash/code2media-qwen3.5-9b-loras) · [Methods & checkpoints](METHODS.md) · [English field notes](LESSONS.md) · [中文复盘：让 9B 写有声 SVG，踩了哪些坑？](LESSONS.zh-CN.md) · [Results CSV](results.csv)
 
 ## Listen: 11 Mandarin clips and 5 paired comparisons
 
@@ -10,11 +12,14 @@ Start with **01**: the last word disappears in both baseline ASR transcripts. Co
 
 **4 of 16 scenes played both tracks. Zero passed speech intelligibility.** On a separate speech test, a net gain of three playable clips hid six fixes and three regressions. [See the paired analysis](LESSONS.md#did-fixing-playback-fix-speech).
 
-Can one language model write both the animation and the voice track? We trained six [Qwen3.5-9B LoRAs](https://huggingface.co/EstarHash/code2media-qwen3.5-9b-loras) to study where that breaks down.
+## What does Code2Media reproduce?
 
-**Independent, unofficial research.** We reproduce parts of the idea in [Qwen-SVG](https://github.com/QwenLM/Qwen-SVG), not its model or training pipeline. Our visual branch writes SVG with CSS animation. Our speech branch uses WORLD-JS parametric speech, not Qwen-SVG's cosine-based CodeAudio. The results below are ours, not a comparison against Qwen-SVG.
+We test the idea of using code as a shared media representation. The six LoRAs are our own experiments, not official Qwen-SVG weights. Our visual branch writes SVG with CSS animation. Our speech branch uses WORLD-JS parametric speech, not Qwen-SVG's cosine-based CodeAudio. The results below are ours, not a comparison against Qwen-SVG.
 
 ## Start without a GPU
+
+    git clone https://github.com/Estrellajer/Qwen-SVG-Reproduction.git
+    cd Qwen-SVG-Reproduction
 
 With Python and Node.js on PATH, run in a fresh virtual environment:
 
